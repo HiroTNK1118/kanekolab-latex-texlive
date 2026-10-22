@@ -95,7 +95,7 @@ jobs:
 
           gh release create "$IMAGE_TAG" \
             --target "$GITHUB_SHA" \
-            --title "${IMAGE##*/} ${IMAGE_TAG} ($(date + '%Y/%m/%d'))" \
+            --title "${IMAGE##*/} ${IMAGE_TAG} ($(date +'%Y/%m/%d'))" \
             --generate-notes \
             --draft \
             --notes "## Docker Image
