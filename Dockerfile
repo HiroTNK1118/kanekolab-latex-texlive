@@ -1,7 +1,7 @@
 #----------
 # install base image (ghcr.io/hirotnk1118/kanekolab-latex-base)
 #----------
-FROM ghcr.io/hirotnk1118/kanekolab-latex-base:26.2.2
+FROM ghcr.io/hirotnk1118/kanekolab-latex-base:26.2.3
 
 ENV DEBIAN_FRONTEND=noninteractive
 ENV DEBCONF_NOWARNINGS=yes
