@@ -18,7 +18,7 @@ env:
   REGISTRY: ghcr.io
   IMAGE_NAME: hirotnk1118/kanekolab-latex-texlive
   TEXLIVE_VER: 26
-  IMAGE_VER: 0
+  IMAGE_VER: 1
 
 jobs:
   build-and-release:

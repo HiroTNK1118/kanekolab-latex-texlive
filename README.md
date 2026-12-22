@@ -14,9 +14,10 @@ TeX LiveをDocker上で動かすためのコンテナビルド用リポジトリ
 | 24.2.0 | 2025/1/13  |    docker-test-base:24.1.0     |   2024   | amd64, arm64 | [ghcr.io](https://github.com/HiroTNK1118/docker-test/pkgs/container/docker-test/336101401?tag=24.2.0)                          |
 | 24.3.0 | 2025/1/30  |    docker-test-base:24.2.0     |   2024   | amd64, arm64 | [ghcr.io](https://github.com/HiroTNK1118/docker-test/pkgs/container/docker-test/346136001?tag=24.3.0)                          |
 | 26.0.0 | 2026/10/13 | kanekolab-latex-texlive:26.2.0 |   2026   |    amd64     | [ghcr.io](https://github.com/HiroTNK1118/kanekolab-latex-texlive/pkgs/container/kanekolab-latex-texlive/1379282426?tag=26.0.0) |
-| 26.0.1 | 2026/10/22 | kanekolab-latex-texlive:26.2.1 |   2026   |    amd64     | [ghcr.io](https://github.com/users/HiroTNK1118/packages/container/kanekolab-latex-texlive/1426400931?tag=26.0.1)               |
-| 26.0.2 | 2026/12/10 | kanekolab-latex-texlive:26.2.2 |   2026   |    amd64     | [ghcr.io](https://github.com/users/HiroTNK1118/packages/container/kanekolab-latex-texlive/1737214502?tag=26.0.2)               |
-| 26.0.3 | 2026/12/18 | kanekolab-latex-texlive:26.2.3 |   2026   |    amd64     | [ghcr.io]()                                                                                                                    |
+| 26.0.1 | 2026/10/22 | kanekolab-latex-texlive:26.2.1 |   2026   |    amd64     | [ghcr.io](https://github.com/HiroTNK1118/kanekolab-latex-texlive/pkgs/container/kanekolab-latex-texlive/1426400931?tag=26.0.1) |
+| 26.0.2 | 2026/12/10 | kanekolab-latex-texlive:26.2.2 |   2026   |    amd64     | [ghcr.io](https://github.com/HiroTNK1118/kanekolab-latex-texlive/pkgs/container/kanekolab-latex-texlive/1737214502?tag=26.0.2) |
+| 26.0.3 | 2026/12/18 | kanekolab-latex-texlive:26.2.3 |   2026   |    amd64     | [ghcr.io](https://github.com/HiroTNK1118/kanekolab-latex-texlive/pkgs/container/kanekolab-latex-texlive/1793968295?tag=26.0.3) |
+| 26.1.0 | 2026/12/23 | kanekolab-latex-texlive:26.3.0 |   2026   |    amd64     | [ghcr.io]() |
 
 ## 概要
 
