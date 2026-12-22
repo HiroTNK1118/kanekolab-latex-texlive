@@ -59,13 +59,12 @@ RUN set -euxo pipefail; \
         "/usr/local/texlive/${TEXLIVE_VERSION}/texmf-dist/source"; \
     mktexlsr; \
     \
-    # Install create_font_cache.sh and generate font cache
-    curl -fsSL \
-        -o /tmp/create_font_cache.sh \
-        https://raw.githubusercontent.com/HiroTNK1118/kanekolab-latex-texlive/main/create_font_cache.sh; \
-    chmod +x /tmp/create_font_cache.sh; \
-    /tmp/create_font_cache.sh; \
-    rm -f /tmp/create_font_cache.sh; \
+    # Generate the LuaTeX font cache
+    for x in $(luaotfload-tool --list=* --fields=fullpath); do \
+        luatex -interaction=nonstopmode \
+            "\\relax\\input luaotfload.sty \\font\\x[$x]\\bye" \
+            > /dev/null; \
+    done; \
     \
     # Add user "latex" and prepare working directory
     useradd -m -s /bin/bash latex; \
